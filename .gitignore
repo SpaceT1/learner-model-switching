@@ -1,0 +1,4 @@
+work/
+data/*.csv
+__pycache__/
+*.pyc

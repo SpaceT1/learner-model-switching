@@ -1,0 +1,1618 @@
+order,strategy,stage,model
+0,Fixed: BKT literature,0,M1
+0,Fixed: BKT literature,1,M1
+0,Fixed: BKT literature,2,M1
+0,Fixed: BKT literature,3,M1
+0,Fixed: BKT literature,4,M1
+0,Fixed: BKT literature,5,M1
+0,Fixed: BKT literature,6,M1
+0,Fixed: BKT literature,7,M1
+0,Fixed: BKT literature,8,M1
+0,Fixed: BKT literature,9,M1
+0,Fixed: BKT literature,10,M1
+0,Fixed: BKT literature,11,M1
+0,Fixed: BKT literature,12,M1
+0,Fixed: BKT literature,13,M1
+0,Fixed: BKT literature,14,M1
+0,Fixed: BKT literature,15,M1
+0,Fixed: BKT literature,16,M1
+0,Fixed: BKT literature,17,M1
+0,Fixed: BKT literature,18,M1
+0,Fixed: BKT literature,19,M1
+0,Fixed: BKT literature,20,M1
+0,Fixed: BKT fitted,0,M1
+0,Fixed: BKT fitted,1,M2
+0,Fixed: BKT fitted,2,M2
+0,Fixed: BKT fitted,3,M2
+0,Fixed: BKT fitted,4,M2
+0,Fixed: BKT fitted,5,M2
+0,Fixed: BKT fitted,6,M2
+0,Fixed: BKT fitted,7,M2
+0,Fixed: BKT fitted,8,M2
+0,Fixed: BKT fitted,9,M2
+0,Fixed: BKT fitted,10,M2
+0,Fixed: BKT fitted,11,M2
+0,Fixed: BKT fitted,12,M2
+0,Fixed: BKT fitted,13,M2
+0,Fixed: BKT fitted,14,M2
+0,Fixed: BKT fitted,15,M2
+0,Fixed: BKT fitted,16,M2
+0,Fixed: BKT fitted,17,M2
+0,Fixed: BKT fitted,18,M2
+0,Fixed: BKT fitted,19,M2
+0,Fixed: BKT fitted,20,M2
+0,Fixed: logistic regression,0,M1
+0,Fixed: logistic regression,1,M3
+0,Fixed: logistic regression,2,M3
+0,Fixed: logistic regression,3,M3
+0,Fixed: logistic regression,4,M3
+0,Fixed: logistic regression,5,M3
+0,Fixed: logistic regression,6,M3
+0,Fixed: logistic regression,7,M3
+0,Fixed: logistic regression,8,M3
+0,Fixed: logistic regression,9,M3
+0,Fixed: logistic regression,10,M3
+0,Fixed: logistic regression,11,M3
+0,Fixed: logistic regression,12,M3
+0,Fixed: logistic regression,13,M3
+0,Fixed: logistic regression,14,M3
+0,Fixed: logistic regression,15,M3
+0,Fixed: logistic regression,16,M3
+0,Fixed: logistic regression,17,M3
+0,Fixed: logistic regression,18,M3
+0,Fixed: logistic regression,19,M3
+0,Fixed: logistic regression,20,M3
+0,Fixed: XGBoost,0,M1
+0,Fixed: XGBoost,1,M4
+0,Fixed: XGBoost,2,M4
+0,Fixed: XGBoost,3,M4
+0,Fixed: XGBoost,4,M4
+0,Fixed: XGBoost,5,M4
+0,Fixed: XGBoost,6,M4
+0,Fixed: XGBoost,7,M4
+0,Fixed: XGBoost,8,M4
+0,Fixed: XGBoost,9,M4
+0,Fixed: XGBoost,10,M4
+0,Fixed: XGBoost,11,M4
+0,Fixed: XGBoost,12,M4
+0,Fixed: XGBoost,13,M4
+0,Fixed: XGBoost,14,M4
+0,Fixed: XGBoost,15,M4
+0,Fixed: XGBoost,16,M4
+0,Fixed: XGBoost,17,M4
+0,Fixed: XGBoost,18,M4
+0,Fixed: XGBoost,19,M4
+0,Fixed: XGBoost,20,M4
+0,Threshold rule,0,M1
+0,Threshold rule,1,M3
+0,Threshold rule,2,M3
+0,Threshold rule,3,M3
+0,Threshold rule,4,M4
+0,Threshold rule,5,M4
+0,Threshold rule,6,M4
+0,Threshold rule,7,M4
+0,Threshold rule,8,M4
+0,Threshold rule,9,M4
+0,Threshold rule,10,M4
+0,Threshold rule,11,M4
+0,Threshold rule,12,M4
+0,Threshold rule,13,M4
+0,Threshold rule,14,M4
+0,Threshold rule,15,M4
+0,Threshold rule,16,M4
+0,Threshold rule,17,M4
+0,Threshold rule,18,M4
+0,Threshold rule,19,M4
+0,Threshold rule,20,M4
+0,Validation-based switching,0,M1
+0,Validation-based switching,1,M1
+0,Validation-based switching,2,M3
+0,Validation-based switching,3,M3
+0,Validation-based switching,4,M4
+0,Validation-based switching,5,M3
+0,Validation-based switching,6,M4
+0,Validation-based switching,7,M4
+0,Validation-based switching,8,M4
+0,Validation-based switching,9,M4
+0,Validation-based switching,10,M4
+0,Validation-based switching,11,M4
+0,Validation-based switching,12,M4
+0,Validation-based switching,13,M4
+0,Validation-based switching,14,M4
+0,Validation-based switching,15,M4
+0,Validation-based switching,16,M4
+0,Validation-based switching,17,M4
+0,Validation-based switching,18,M4
+0,Validation-based switching,19,M4
+0,Validation-based switching,20,M4
+0,Oracle (hindsight),0,M1
+0,Oracle (hindsight),1,M3
+0,Oracle (hindsight),2,M3
+0,Oracle (hindsight),3,M4
+0,Oracle (hindsight),4,M3
+0,Oracle (hindsight),5,M4
+0,Oracle (hindsight),6,M4
+0,Oracle (hindsight),7,M4
+0,Oracle (hindsight),8,M4
+0,Oracle (hindsight),9,M4
+0,Oracle (hindsight),10,M4
+0,Oracle (hindsight),11,M4
+0,Oracle (hindsight),12,M4
+0,Oracle (hindsight),13,M4
+0,Oracle (hindsight),14,M4
+0,Oracle (hindsight),15,M4
+0,Oracle (hindsight),16,M4
+0,Oracle (hindsight),17,M4
+0,Oracle (hindsight),18,M4
+0,Oracle (hindsight),19,M4
+0,Oracle (hindsight),20,M4
+1,Fixed: BKT literature,0,M1
+1,Fixed: BKT literature,1,M1
+1,Fixed: BKT literature,2,M1
+1,Fixed: BKT literature,3,M1
+1,Fixed: BKT literature,4,M1
+1,Fixed: BKT literature,5,M1
+1,Fixed: BKT literature,6,M1
+1,Fixed: BKT literature,7,M1
+1,Fixed: BKT literature,8,M1
+1,Fixed: BKT literature,9,M1
+1,Fixed: BKT literature,10,M1
+1,Fixed: BKT literature,11,M1
+1,Fixed: BKT literature,12,M1
+1,Fixed: BKT literature,13,M1
+1,Fixed: BKT literature,14,M1
+1,Fixed: BKT literature,15,M1
+1,Fixed: BKT literature,16,M1
+1,Fixed: BKT literature,17,M1
+1,Fixed: BKT literature,18,M1
+1,Fixed: BKT literature,19,M1
+1,Fixed: BKT literature,20,M1
+1,Fixed: BKT fitted,0,M1
+1,Fixed: BKT fitted,1,M2
+1,Fixed: BKT fitted,2,M2
+1,Fixed: BKT fitted,3,M2
+1,Fixed: BKT fitted,4,M2
+1,Fixed: BKT fitted,5,M2
+1,Fixed: BKT fitted,6,M2
+1,Fixed: BKT fitted,7,M2
+1,Fixed: BKT fitted,8,M2
+1,Fixed: BKT fitted,9,M2
+1,Fixed: BKT fitted,10,M2
+1,Fixed: BKT fitted,11,M2
+1,Fixed: BKT fitted,12,M2
+1,Fixed: BKT fitted,13,M2
+1,Fixed: BKT fitted,14,M2
+1,Fixed: BKT fitted,15,M2
+1,Fixed: BKT fitted,16,M2
+1,Fixed: BKT fitted,17,M2
+1,Fixed: BKT fitted,18,M2
+1,Fixed: BKT fitted,19,M2
+1,Fixed: BKT fitted,20,M2
+1,Fixed: logistic regression,0,M1
+1,Fixed: logistic regression,1,M3
+1,Fixed: logistic regression,2,M3
+1,Fixed: logistic regression,3,M3
+1,Fixed: logistic regression,4,M3
+1,Fixed: logistic regression,5,M3
+1,Fixed: logistic regression,6,M3
+1,Fixed: logistic regression,7,M3
+1,Fixed: logistic regression,8,M3
+1,Fixed: logistic regression,9,M3
+1,Fixed: logistic regression,10,M3
+1,Fixed: logistic regression,11,M3
+1,Fixed: logistic regression,12,M3
+1,Fixed: logistic regression,13,M3
+1,Fixed: logistic regression,14,M3
+1,Fixed: logistic regression,15,M3
+1,Fixed: logistic regression,16,M3
+1,Fixed: logistic regression,17,M3
+1,Fixed: logistic regression,18,M3
+1,Fixed: logistic regression,19,M3
+1,Fixed: logistic regression,20,M3
+1,Fixed: XGBoost,0,M1
+1,Fixed: XGBoost,1,M4
+1,Fixed: XGBoost,2,M4
+1,Fixed: XGBoost,3,M4
+1,Fixed: XGBoost,4,M4
+1,Fixed: XGBoost,5,M4
+1,Fixed: XGBoost,6,M4
+1,Fixed: XGBoost,7,M4
+1,Fixed: XGBoost,8,M4
+1,Fixed: XGBoost,9,M4
+1,Fixed: XGBoost,10,M4
+1,Fixed: XGBoost,11,M4
+1,Fixed: XGBoost,12,M4
+1,Fixed: XGBoost,13,M4
+1,Fixed: XGBoost,14,M4
+1,Fixed: XGBoost,15,M4
+1,Fixed: XGBoost,16,M4
+1,Fixed: XGBoost,17,M4
+1,Fixed: XGBoost,18,M4
+1,Fixed: XGBoost,19,M4
+1,Fixed: XGBoost,20,M4
+1,Threshold rule,0,M1
+1,Threshold rule,1,M3
+1,Threshold rule,2,M3
+1,Threshold rule,3,M3
+1,Threshold rule,4,M4
+1,Threshold rule,5,M4
+1,Threshold rule,6,M4
+1,Threshold rule,7,M4
+1,Threshold rule,8,M4
+1,Threshold rule,9,M4
+1,Threshold rule,10,M4
+1,Threshold rule,11,M4
+1,Threshold rule,12,M4
+1,Threshold rule,13,M4
+1,Threshold rule,14,M4
+1,Threshold rule,15,M4
+1,Threshold rule,16,M4
+1,Threshold rule,17,M4
+1,Threshold rule,18,M4
+1,Threshold rule,19,M4
+1,Threshold rule,20,M4
+1,Validation-based switching,0,M1
+1,Validation-based switching,1,M1
+1,Validation-based switching,2,M3
+1,Validation-based switching,3,M4
+1,Validation-based switching,4,M4
+1,Validation-based switching,5,M3
+1,Validation-based switching,6,M4
+1,Validation-based switching,7,M4
+1,Validation-based switching,8,M4
+1,Validation-based switching,9,M4
+1,Validation-based switching,10,M4
+1,Validation-based switching,11,M4
+1,Validation-based switching,12,M4
+1,Validation-based switching,13,M4
+1,Validation-based switching,14,M4
+1,Validation-based switching,15,M4
+1,Validation-based switching,16,M4
+1,Validation-based switching,17,M4
+1,Validation-based switching,18,M4
+1,Validation-based switching,19,M4
+1,Validation-based switching,20,M4
+1,Oracle (hindsight),0,M1
+1,Oracle (hindsight),1,M3
+1,Oracle (hindsight),2,M4
+1,Oracle (hindsight),3,M4
+1,Oracle (hindsight),4,M3
+1,Oracle (hindsight),5,M4
+1,Oracle (hindsight),6,M4
+1,Oracle (hindsight),7,M4
+1,Oracle (hindsight),8,M4
+1,Oracle (hindsight),9,M4
+1,Oracle (hindsight),10,M4
+1,Oracle (hindsight),11,M4
+1,Oracle (hindsight),12,M4
+1,Oracle (hindsight),13,M4
+1,Oracle (hindsight),14,M4
+1,Oracle (hindsight),15,M4
+1,Oracle (hindsight),16,M4
+1,Oracle (hindsight),17,M4
+1,Oracle (hindsight),18,M4
+1,Oracle (hindsight),19,M4
+1,Oracle (hindsight),20,M4
+2,Fixed: BKT literature,0,M1
+2,Fixed: BKT literature,1,M1
+2,Fixed: BKT literature,2,M1
+2,Fixed: BKT literature,3,M1
+2,Fixed: BKT literature,4,M1
+2,Fixed: BKT literature,5,M1
+2,Fixed: BKT literature,6,M1
+2,Fixed: BKT literature,7,M1
+2,Fixed: BKT literature,8,M1
+2,Fixed: BKT literature,9,M1
+2,Fixed: BKT literature,10,M1
+2,Fixed: BKT literature,11,M1
+2,Fixed: BKT literature,12,M1
+2,Fixed: BKT literature,13,M1
+2,Fixed: BKT literature,14,M1
+2,Fixed: BKT literature,15,M1
+2,Fixed: BKT literature,16,M1
+2,Fixed: BKT literature,17,M1
+2,Fixed: BKT literature,18,M1
+2,Fixed: BKT literature,19,M1
+2,Fixed: BKT literature,20,M1
+2,Fixed: BKT fitted,0,M1
+2,Fixed: BKT fitted,1,M2
+2,Fixed: BKT fitted,2,M2
+2,Fixed: BKT fitted,3,M2
+2,Fixed: BKT fitted,4,M2
+2,Fixed: BKT fitted,5,M2
+2,Fixed: BKT fitted,6,M2
+2,Fixed: BKT fitted,7,M2
+2,Fixed: BKT fitted,8,M2
+2,Fixed: BKT fitted,9,M2
+2,Fixed: BKT fitted,10,M2
+2,Fixed: BKT fitted,11,M2
+2,Fixed: BKT fitted,12,M2
+2,Fixed: BKT fitted,13,M2
+2,Fixed: BKT fitted,14,M2
+2,Fixed: BKT fitted,15,M2
+2,Fixed: BKT fitted,16,M2
+2,Fixed: BKT fitted,17,M2
+2,Fixed: BKT fitted,18,M2
+2,Fixed: BKT fitted,19,M2
+2,Fixed: BKT fitted,20,M2
+2,Fixed: logistic regression,0,M1
+2,Fixed: logistic regression,1,M3
+2,Fixed: logistic regression,2,M3
+2,Fixed: logistic regression,3,M3
+2,Fixed: logistic regression,4,M3
+2,Fixed: logistic regression,5,M3
+2,Fixed: logistic regression,6,M3
+2,Fixed: logistic regression,7,M3
+2,Fixed: logistic regression,8,M3
+2,Fixed: logistic regression,9,M3
+2,Fixed: logistic regression,10,M3
+2,Fixed: logistic regression,11,M3
+2,Fixed: logistic regression,12,M3
+2,Fixed: logistic regression,13,M3
+2,Fixed: logistic regression,14,M3
+2,Fixed: logistic regression,15,M3
+2,Fixed: logistic regression,16,M3
+2,Fixed: logistic regression,17,M3
+2,Fixed: logistic regression,18,M3
+2,Fixed: logistic regression,19,M3
+2,Fixed: logistic regression,20,M3
+2,Fixed: XGBoost,0,M1
+2,Fixed: XGBoost,1,M4
+2,Fixed: XGBoost,2,M4
+2,Fixed: XGBoost,3,M4
+2,Fixed: XGBoost,4,M4
+2,Fixed: XGBoost,5,M4
+2,Fixed: XGBoost,6,M4
+2,Fixed: XGBoost,7,M4
+2,Fixed: XGBoost,8,M4
+2,Fixed: XGBoost,9,M4
+2,Fixed: XGBoost,10,M4
+2,Fixed: XGBoost,11,M4
+2,Fixed: XGBoost,12,M4
+2,Fixed: XGBoost,13,M4
+2,Fixed: XGBoost,14,M4
+2,Fixed: XGBoost,15,M4
+2,Fixed: XGBoost,16,M4
+2,Fixed: XGBoost,17,M4
+2,Fixed: XGBoost,18,M4
+2,Fixed: XGBoost,19,M4
+2,Fixed: XGBoost,20,M4
+2,Threshold rule,0,M1
+2,Threshold rule,1,M3
+2,Threshold rule,2,M3
+2,Threshold rule,3,M3
+2,Threshold rule,4,M4
+2,Threshold rule,5,M4
+2,Threshold rule,6,M4
+2,Threshold rule,7,M4
+2,Threshold rule,8,M4
+2,Threshold rule,9,M4
+2,Threshold rule,10,M4
+2,Threshold rule,11,M4
+2,Threshold rule,12,M4
+2,Threshold rule,13,M4
+2,Threshold rule,14,M4
+2,Threshold rule,15,M4
+2,Threshold rule,16,M4
+2,Threshold rule,17,M4
+2,Threshold rule,18,M4
+2,Threshold rule,19,M4
+2,Threshold rule,20,M4
+2,Validation-based switching,0,M1
+2,Validation-based switching,1,M1
+2,Validation-based switching,2,M3
+2,Validation-based switching,3,M4
+2,Validation-based switching,4,M3
+2,Validation-based switching,5,M4
+2,Validation-based switching,6,M4
+2,Validation-based switching,7,M3
+2,Validation-based switching,8,M4
+2,Validation-based switching,9,M4
+2,Validation-based switching,10,M4
+2,Validation-based switching,11,M4
+2,Validation-based switching,12,M4
+2,Validation-based switching,13,M4
+2,Validation-based switching,14,M4
+2,Validation-based switching,15,M4
+2,Validation-based switching,16,M4
+2,Validation-based switching,17,M4
+2,Validation-based switching,18,M4
+2,Validation-based switching,19,M4
+2,Validation-based switching,20,M4
+2,Oracle (hindsight),0,M1
+2,Oracle (hindsight),1,M3
+2,Oracle (hindsight),2,M4
+2,Oracle (hindsight),3,M3
+2,Oracle (hindsight),4,M4
+2,Oracle (hindsight),5,M4
+2,Oracle (hindsight),6,M3
+2,Oracle (hindsight),7,M4
+2,Oracle (hindsight),8,M4
+2,Oracle (hindsight),9,M4
+2,Oracle (hindsight),10,M4
+2,Oracle (hindsight),11,M4
+2,Oracle (hindsight),12,M4
+2,Oracle (hindsight),13,M4
+2,Oracle (hindsight),14,M4
+2,Oracle (hindsight),15,M4
+2,Oracle (hindsight),16,M4
+2,Oracle (hindsight),17,M4
+2,Oracle (hindsight),18,M4
+2,Oracle (hindsight),19,M4
+2,Oracle (hindsight),20,M4
+3,Fixed: BKT literature,0,M1
+3,Fixed: BKT literature,1,M1
+3,Fixed: BKT literature,2,M1
+3,Fixed: BKT literature,3,M1
+3,Fixed: BKT literature,4,M1
+3,Fixed: BKT literature,5,M1
+3,Fixed: BKT literature,6,M1
+3,Fixed: BKT literature,7,M1
+3,Fixed: BKT literature,8,M1
+3,Fixed: BKT literature,9,M1
+3,Fixed: BKT literature,10,M1
+3,Fixed: BKT literature,11,M1
+3,Fixed: BKT literature,12,M1
+3,Fixed: BKT literature,13,M1
+3,Fixed: BKT literature,14,M1
+3,Fixed: BKT literature,15,M1
+3,Fixed: BKT literature,16,M1
+3,Fixed: BKT literature,17,M1
+3,Fixed: BKT literature,18,M1
+3,Fixed: BKT literature,19,M1
+3,Fixed: BKT literature,20,M1
+3,Fixed: BKT fitted,0,M1
+3,Fixed: BKT fitted,1,M2
+3,Fixed: BKT fitted,2,M2
+3,Fixed: BKT fitted,3,M2
+3,Fixed: BKT fitted,4,M2
+3,Fixed: BKT fitted,5,M2
+3,Fixed: BKT fitted,6,M2
+3,Fixed: BKT fitted,7,M2
+3,Fixed: BKT fitted,8,M2
+3,Fixed: BKT fitted,9,M2
+3,Fixed: BKT fitted,10,M2
+3,Fixed: BKT fitted,11,M2
+3,Fixed: BKT fitted,12,M2
+3,Fixed: BKT fitted,13,M2
+3,Fixed: BKT fitted,14,M2
+3,Fixed: BKT fitted,15,M2
+3,Fixed: BKT fitted,16,M2
+3,Fixed: BKT fitted,17,M2
+3,Fixed: BKT fitted,18,M2
+3,Fixed: BKT fitted,19,M2
+3,Fixed: BKT fitted,20,M2
+3,Fixed: logistic regression,0,M1
+3,Fixed: logistic regression,1,M3
+3,Fixed: logistic regression,2,M3
+3,Fixed: logistic regression,3,M3
+3,Fixed: logistic regression,4,M3
+3,Fixed: logistic regression,5,M3
+3,Fixed: logistic regression,6,M3
+3,Fixed: logistic regression,7,M3
+3,Fixed: logistic regression,8,M3
+3,Fixed: logistic regression,9,M3
+3,Fixed: logistic regression,10,M3
+3,Fixed: logistic regression,11,M3
+3,Fixed: logistic regression,12,M3
+3,Fixed: logistic regression,13,M3
+3,Fixed: logistic regression,14,M3
+3,Fixed: logistic regression,15,M3
+3,Fixed: logistic regression,16,M3
+3,Fixed: logistic regression,17,M3
+3,Fixed: logistic regression,18,M3
+3,Fixed: logistic regression,19,M3
+3,Fixed: logistic regression,20,M3
+3,Fixed: XGBoost,0,M1
+3,Fixed: XGBoost,1,M4
+3,Fixed: XGBoost,2,M4
+3,Fixed: XGBoost,3,M4
+3,Fixed: XGBoost,4,M4
+3,Fixed: XGBoost,5,M4
+3,Fixed: XGBoost,6,M4
+3,Fixed: XGBoost,7,M4
+3,Fixed: XGBoost,8,M4
+3,Fixed: XGBoost,9,M4
+3,Fixed: XGBoost,10,M4
+3,Fixed: XGBoost,11,M4
+3,Fixed: XGBoost,12,M4
+3,Fixed: XGBoost,13,M4
+3,Fixed: XGBoost,14,M4
+3,Fixed: XGBoost,15,M4
+3,Fixed: XGBoost,16,M4
+3,Fixed: XGBoost,17,M4
+3,Fixed: XGBoost,18,M4
+3,Fixed: XGBoost,19,M4
+3,Fixed: XGBoost,20,M4
+3,Threshold rule,0,M1
+3,Threshold rule,1,M3
+3,Threshold rule,2,M3
+3,Threshold rule,3,M3
+3,Threshold rule,4,M4
+3,Threshold rule,5,M4
+3,Threshold rule,6,M4
+3,Threshold rule,7,M4
+3,Threshold rule,8,M4
+3,Threshold rule,9,M4
+3,Threshold rule,10,M4
+3,Threshold rule,11,M4
+3,Threshold rule,12,M4
+3,Threshold rule,13,M4
+3,Threshold rule,14,M4
+3,Threshold rule,15,M4
+3,Threshold rule,16,M4
+3,Threshold rule,17,M4
+3,Threshold rule,18,M4
+3,Threshold rule,19,M4
+3,Threshold rule,20,M4
+3,Validation-based switching,0,M1
+3,Validation-based switching,1,M1
+3,Validation-based switching,2,M4
+3,Validation-based switching,3,M3
+3,Validation-based switching,4,M3
+3,Validation-based switching,5,M4
+3,Validation-based switching,6,M4
+3,Validation-based switching,7,M4
+3,Validation-based switching,8,M4
+3,Validation-based switching,9,M4
+3,Validation-based switching,10,M4
+3,Validation-based switching,11,M4
+3,Validation-based switching,12,M3
+3,Validation-based switching,13,M4
+3,Validation-based switching,14,M4
+3,Validation-based switching,15,M4
+3,Validation-based switching,16,M4
+3,Validation-based switching,17,M4
+3,Validation-based switching,18,M4
+3,Validation-based switching,19,M4
+3,Validation-based switching,20,M4
+3,Oracle (hindsight),0,M1
+3,Oracle (hindsight),1,M4
+3,Oracle (hindsight),2,M3
+3,Oracle (hindsight),3,M3
+3,Oracle (hindsight),4,M4
+3,Oracle (hindsight),5,M4
+3,Oracle (hindsight),6,M4
+3,Oracle (hindsight),7,M4
+3,Oracle (hindsight),8,M4
+3,Oracle (hindsight),9,M4
+3,Oracle (hindsight),10,M4
+3,Oracle (hindsight),11,M3
+3,Oracle (hindsight),12,M4
+3,Oracle (hindsight),13,M4
+3,Oracle (hindsight),14,M4
+3,Oracle (hindsight),15,M4
+3,Oracle (hindsight),16,M4
+3,Oracle (hindsight),17,M4
+3,Oracle (hindsight),18,M4
+3,Oracle (hindsight),19,M4
+3,Oracle (hindsight),20,M4
+4,Fixed: BKT literature,0,M1
+4,Fixed: BKT literature,1,M1
+4,Fixed: BKT literature,2,M1
+4,Fixed: BKT literature,3,M1
+4,Fixed: BKT literature,4,M1
+4,Fixed: BKT literature,5,M1
+4,Fixed: BKT literature,6,M1
+4,Fixed: BKT literature,7,M1
+4,Fixed: BKT literature,8,M1
+4,Fixed: BKT literature,9,M1
+4,Fixed: BKT literature,10,M1
+4,Fixed: BKT literature,11,M1
+4,Fixed: BKT literature,12,M1
+4,Fixed: BKT literature,13,M1
+4,Fixed: BKT literature,14,M1
+4,Fixed: BKT literature,15,M1
+4,Fixed: BKT literature,16,M1
+4,Fixed: BKT literature,17,M1
+4,Fixed: BKT literature,18,M1
+4,Fixed: BKT literature,19,M1
+4,Fixed: BKT literature,20,M1
+4,Fixed: BKT fitted,0,M1
+4,Fixed: BKT fitted,1,M2
+4,Fixed: BKT fitted,2,M2
+4,Fixed: BKT fitted,3,M2
+4,Fixed: BKT fitted,4,M2
+4,Fixed: BKT fitted,5,M2
+4,Fixed: BKT fitted,6,M2
+4,Fixed: BKT fitted,7,M2
+4,Fixed: BKT fitted,8,M2
+4,Fixed: BKT fitted,9,M2
+4,Fixed: BKT fitted,10,M2
+4,Fixed: BKT fitted,11,M2
+4,Fixed: BKT fitted,12,M2
+4,Fixed: BKT fitted,13,M2
+4,Fixed: BKT fitted,14,M2
+4,Fixed: BKT fitted,15,M2
+4,Fixed: BKT fitted,16,M2
+4,Fixed: BKT fitted,17,M2
+4,Fixed: BKT fitted,18,M2
+4,Fixed: BKT fitted,19,M2
+4,Fixed: BKT fitted,20,M2
+4,Fixed: logistic regression,0,M1
+4,Fixed: logistic regression,1,M3
+4,Fixed: logistic regression,2,M3
+4,Fixed: logistic regression,3,M3
+4,Fixed: logistic regression,4,M3
+4,Fixed: logistic regression,5,M3
+4,Fixed: logistic regression,6,M3
+4,Fixed: logistic regression,7,M3
+4,Fixed: logistic regression,8,M3
+4,Fixed: logistic regression,9,M3
+4,Fixed: logistic regression,10,M3
+4,Fixed: logistic regression,11,M3
+4,Fixed: logistic regression,12,M3
+4,Fixed: logistic regression,13,M3
+4,Fixed: logistic regression,14,M3
+4,Fixed: logistic regression,15,M3
+4,Fixed: logistic regression,16,M3
+4,Fixed: logistic regression,17,M3
+4,Fixed: logistic regression,18,M3
+4,Fixed: logistic regression,19,M3
+4,Fixed: logistic regression,20,M3
+4,Fixed: XGBoost,0,M1
+4,Fixed: XGBoost,1,M4
+4,Fixed: XGBoost,2,M4
+4,Fixed: XGBoost,3,M4
+4,Fixed: XGBoost,4,M4
+4,Fixed: XGBoost,5,M4
+4,Fixed: XGBoost,6,M4
+4,Fixed: XGBoost,7,M4
+4,Fixed: XGBoost,8,M4
+4,Fixed: XGBoost,9,M4
+4,Fixed: XGBoost,10,M4
+4,Fixed: XGBoost,11,M4
+4,Fixed: XGBoost,12,M4
+4,Fixed: XGBoost,13,M4
+4,Fixed: XGBoost,14,M4
+4,Fixed: XGBoost,15,M4
+4,Fixed: XGBoost,16,M4
+4,Fixed: XGBoost,17,M4
+4,Fixed: XGBoost,18,M4
+4,Fixed: XGBoost,19,M4
+4,Fixed: XGBoost,20,M4
+4,Threshold rule,0,M1
+4,Threshold rule,1,M3
+4,Threshold rule,2,M3
+4,Threshold rule,3,M3
+4,Threshold rule,4,M4
+4,Threshold rule,5,M4
+4,Threshold rule,6,M4
+4,Threshold rule,7,M4
+4,Threshold rule,8,M4
+4,Threshold rule,9,M4
+4,Threshold rule,10,M4
+4,Threshold rule,11,M4
+4,Threshold rule,12,M4
+4,Threshold rule,13,M4
+4,Threshold rule,14,M4
+4,Threshold rule,15,M4
+4,Threshold rule,16,M4
+4,Threshold rule,17,M4
+4,Threshold rule,18,M4
+4,Threshold rule,19,M4
+4,Threshold rule,20,M4
+4,Validation-based switching,0,M1
+4,Validation-based switching,1,M1
+4,Validation-based switching,2,M3
+4,Validation-based switching,3,M3
+4,Validation-based switching,4,M3
+4,Validation-based switching,5,M4
+4,Validation-based switching,6,M4
+4,Validation-based switching,7,M4
+4,Validation-based switching,8,M4
+4,Validation-based switching,9,M4
+4,Validation-based switching,10,M4
+4,Validation-based switching,11,M4
+4,Validation-based switching,12,M2
+4,Validation-based switching,13,M4
+4,Validation-based switching,14,M4
+4,Validation-based switching,15,M4
+4,Validation-based switching,16,M4
+4,Validation-based switching,17,M4
+4,Validation-based switching,18,M4
+4,Validation-based switching,19,M4
+4,Validation-based switching,20,M4
+4,Oracle (hindsight),0,M1
+4,Oracle (hindsight),1,M3
+4,Oracle (hindsight),2,M3
+4,Oracle (hindsight),3,M3
+4,Oracle (hindsight),4,M4
+4,Oracle (hindsight),5,M4
+4,Oracle (hindsight),6,M4
+4,Oracle (hindsight),7,M4
+4,Oracle (hindsight),8,M4
+4,Oracle (hindsight),9,M4
+4,Oracle (hindsight),10,M4
+4,Oracle (hindsight),11,M2
+4,Oracle (hindsight),12,M4
+4,Oracle (hindsight),13,M4
+4,Oracle (hindsight),14,M4
+4,Oracle (hindsight),15,M4
+4,Oracle (hindsight),16,M4
+4,Oracle (hindsight),17,M4
+4,Oracle (hindsight),18,M4
+4,Oracle (hindsight),19,M4
+4,Oracle (hindsight),20,M4
+5,Fixed: BKT literature,0,M1
+5,Fixed: BKT literature,1,M1
+5,Fixed: BKT literature,2,M1
+5,Fixed: BKT literature,3,M1
+5,Fixed: BKT literature,4,M1
+5,Fixed: BKT literature,5,M1
+5,Fixed: BKT literature,6,M1
+5,Fixed: BKT literature,7,M1
+5,Fixed: BKT literature,8,M1
+5,Fixed: BKT literature,9,M1
+5,Fixed: BKT literature,10,M1
+5,Fixed: BKT literature,11,M1
+5,Fixed: BKT literature,12,M1
+5,Fixed: BKT literature,13,M1
+5,Fixed: BKT literature,14,M1
+5,Fixed: BKT literature,15,M1
+5,Fixed: BKT literature,16,M1
+5,Fixed: BKT literature,17,M1
+5,Fixed: BKT literature,18,M1
+5,Fixed: BKT literature,19,M1
+5,Fixed: BKT literature,20,M1
+5,Fixed: BKT fitted,0,M1
+5,Fixed: BKT fitted,1,M2
+5,Fixed: BKT fitted,2,M2
+5,Fixed: BKT fitted,3,M2
+5,Fixed: BKT fitted,4,M2
+5,Fixed: BKT fitted,5,M2
+5,Fixed: BKT fitted,6,M2
+5,Fixed: BKT fitted,7,M2
+5,Fixed: BKT fitted,8,M2
+5,Fixed: BKT fitted,9,M2
+5,Fixed: BKT fitted,10,M2
+5,Fixed: BKT fitted,11,M2
+5,Fixed: BKT fitted,12,M2
+5,Fixed: BKT fitted,13,M2
+5,Fixed: BKT fitted,14,M2
+5,Fixed: BKT fitted,15,M2
+5,Fixed: BKT fitted,16,M2
+5,Fixed: BKT fitted,17,M2
+5,Fixed: BKT fitted,18,M2
+5,Fixed: BKT fitted,19,M2
+5,Fixed: BKT fitted,20,M2
+5,Fixed: logistic regression,0,M1
+5,Fixed: logistic regression,1,M3
+5,Fixed: logistic regression,2,M3
+5,Fixed: logistic regression,3,M3
+5,Fixed: logistic regression,4,M3
+5,Fixed: logistic regression,5,M3
+5,Fixed: logistic regression,6,M3
+5,Fixed: logistic regression,7,M3
+5,Fixed: logistic regression,8,M3
+5,Fixed: logistic regression,9,M3
+5,Fixed: logistic regression,10,M3
+5,Fixed: logistic regression,11,M3
+5,Fixed: logistic regression,12,M3
+5,Fixed: logistic regression,13,M3
+5,Fixed: logistic regression,14,M3
+5,Fixed: logistic regression,15,M3
+5,Fixed: logistic regression,16,M3
+5,Fixed: logistic regression,17,M3
+5,Fixed: logistic regression,18,M3
+5,Fixed: logistic regression,19,M3
+5,Fixed: logistic regression,20,M3
+5,Fixed: XGBoost,0,M1
+5,Fixed: XGBoost,1,M4
+5,Fixed: XGBoost,2,M4
+5,Fixed: XGBoost,3,M4
+5,Fixed: XGBoost,4,M4
+5,Fixed: XGBoost,5,M4
+5,Fixed: XGBoost,6,M4
+5,Fixed: XGBoost,7,M4
+5,Fixed: XGBoost,8,M4
+5,Fixed: XGBoost,9,M4
+5,Fixed: XGBoost,10,M4
+5,Fixed: XGBoost,11,M4
+5,Fixed: XGBoost,12,M4
+5,Fixed: XGBoost,13,M4
+5,Fixed: XGBoost,14,M4
+5,Fixed: XGBoost,15,M4
+5,Fixed: XGBoost,16,M4
+5,Fixed: XGBoost,17,M4
+5,Fixed: XGBoost,18,M4
+5,Fixed: XGBoost,19,M4
+5,Fixed: XGBoost,20,M4
+5,Threshold rule,0,M1
+5,Threshold rule,1,M3
+5,Threshold rule,2,M3
+5,Threshold rule,3,M3
+5,Threshold rule,4,M4
+5,Threshold rule,5,M4
+5,Threshold rule,6,M4
+5,Threshold rule,7,M4
+5,Threshold rule,8,M4
+5,Threshold rule,9,M4
+5,Threshold rule,10,M4
+5,Threshold rule,11,M4
+5,Threshold rule,12,M4
+5,Threshold rule,13,M4
+5,Threshold rule,14,M4
+5,Threshold rule,15,M4
+5,Threshold rule,16,M4
+5,Threshold rule,17,M4
+5,Threshold rule,18,M4
+5,Threshold rule,19,M4
+5,Threshold rule,20,M4
+5,Validation-based switching,0,M1
+5,Validation-based switching,1,M1
+5,Validation-based switching,2,M4
+5,Validation-based switching,3,M3
+5,Validation-based switching,4,M4
+5,Validation-based switching,5,M3
+5,Validation-based switching,6,M4
+5,Validation-based switching,7,M4
+5,Validation-based switching,8,M4
+5,Validation-based switching,9,M4
+5,Validation-based switching,10,M4
+5,Validation-based switching,11,M4
+5,Validation-based switching,12,M4
+5,Validation-based switching,13,M4
+5,Validation-based switching,14,M4
+5,Validation-based switching,15,M4
+5,Validation-based switching,16,M4
+5,Validation-based switching,17,M4
+5,Validation-based switching,18,M4
+5,Validation-based switching,19,M4
+5,Validation-based switching,20,M4
+5,Oracle (hindsight),0,M1
+5,Oracle (hindsight),1,M4
+5,Oracle (hindsight),2,M3
+5,Oracle (hindsight),3,M4
+5,Oracle (hindsight),4,M3
+5,Oracle (hindsight),5,M4
+5,Oracle (hindsight),6,M4
+5,Oracle (hindsight),7,M4
+5,Oracle (hindsight),8,M4
+5,Oracle (hindsight),9,M4
+5,Oracle (hindsight),10,M4
+5,Oracle (hindsight),11,M4
+5,Oracle (hindsight),12,M4
+5,Oracle (hindsight),13,M4
+5,Oracle (hindsight),14,M4
+5,Oracle (hindsight),15,M4
+5,Oracle (hindsight),16,M4
+5,Oracle (hindsight),17,M4
+5,Oracle (hindsight),18,M4
+5,Oracle (hindsight),19,M4
+5,Oracle (hindsight),20,M4
+6,Fixed: BKT literature,0,M1
+6,Fixed: BKT literature,1,M1
+6,Fixed: BKT literature,2,M1
+6,Fixed: BKT literature,3,M1
+6,Fixed: BKT literature,4,M1
+6,Fixed: BKT literature,5,M1
+6,Fixed: BKT literature,6,M1
+6,Fixed: BKT literature,7,M1
+6,Fixed: BKT literature,8,M1
+6,Fixed: BKT literature,9,M1
+6,Fixed: BKT literature,10,M1
+6,Fixed: BKT literature,11,M1
+6,Fixed: BKT literature,12,M1
+6,Fixed: BKT literature,13,M1
+6,Fixed: BKT literature,14,M1
+6,Fixed: BKT literature,15,M1
+6,Fixed: BKT literature,16,M1
+6,Fixed: BKT literature,17,M1
+6,Fixed: BKT literature,18,M1
+6,Fixed: BKT literature,19,M1
+6,Fixed: BKT literature,20,M1
+6,Fixed: BKT fitted,0,M1
+6,Fixed: BKT fitted,1,M2
+6,Fixed: BKT fitted,2,M2
+6,Fixed: BKT fitted,3,M2
+6,Fixed: BKT fitted,4,M2
+6,Fixed: BKT fitted,5,M2
+6,Fixed: BKT fitted,6,M2
+6,Fixed: BKT fitted,7,M2
+6,Fixed: BKT fitted,8,M2
+6,Fixed: BKT fitted,9,M2
+6,Fixed: BKT fitted,10,M2
+6,Fixed: BKT fitted,11,M2
+6,Fixed: BKT fitted,12,M2
+6,Fixed: BKT fitted,13,M2
+6,Fixed: BKT fitted,14,M2
+6,Fixed: BKT fitted,15,M2
+6,Fixed: BKT fitted,16,M2
+6,Fixed: BKT fitted,17,M2
+6,Fixed: BKT fitted,18,M2
+6,Fixed: BKT fitted,19,M2
+6,Fixed: BKT fitted,20,M2
+6,Fixed: logistic regression,0,M1
+6,Fixed: logistic regression,1,M3
+6,Fixed: logistic regression,2,M3
+6,Fixed: logistic regression,3,M3
+6,Fixed: logistic regression,4,M3
+6,Fixed: logistic regression,5,M3
+6,Fixed: logistic regression,6,M3
+6,Fixed: logistic regression,7,M3
+6,Fixed: logistic regression,8,M3
+6,Fixed: logistic regression,9,M3
+6,Fixed: logistic regression,10,M3
+6,Fixed: logistic regression,11,M3
+6,Fixed: logistic regression,12,M3
+6,Fixed: logistic regression,13,M3
+6,Fixed: logistic regression,14,M3
+6,Fixed: logistic regression,15,M3
+6,Fixed: logistic regression,16,M3
+6,Fixed: logistic regression,17,M3
+6,Fixed: logistic regression,18,M3
+6,Fixed: logistic regression,19,M3
+6,Fixed: logistic regression,20,M3
+6,Fixed: XGBoost,0,M1
+6,Fixed: XGBoost,1,M4
+6,Fixed: XGBoost,2,M4
+6,Fixed: XGBoost,3,M4
+6,Fixed: XGBoost,4,M4
+6,Fixed: XGBoost,5,M4
+6,Fixed: XGBoost,6,M4
+6,Fixed: XGBoost,7,M4
+6,Fixed: XGBoost,8,M4
+6,Fixed: XGBoost,9,M4
+6,Fixed: XGBoost,10,M4
+6,Fixed: XGBoost,11,M4
+6,Fixed: XGBoost,12,M4
+6,Fixed: XGBoost,13,M4
+6,Fixed: XGBoost,14,M4
+6,Fixed: XGBoost,15,M4
+6,Fixed: XGBoost,16,M4
+6,Fixed: XGBoost,17,M4
+6,Fixed: XGBoost,18,M4
+6,Fixed: XGBoost,19,M4
+6,Fixed: XGBoost,20,M4
+6,Threshold rule,0,M1
+6,Threshold rule,1,M3
+6,Threshold rule,2,M3
+6,Threshold rule,3,M3
+6,Threshold rule,4,M4
+6,Threshold rule,5,M4
+6,Threshold rule,6,M4
+6,Threshold rule,7,M4
+6,Threshold rule,8,M4
+6,Threshold rule,9,M4
+6,Threshold rule,10,M4
+6,Threshold rule,11,M4
+6,Threshold rule,12,M4
+6,Threshold rule,13,M4
+6,Threshold rule,14,M4
+6,Threshold rule,15,M4
+6,Threshold rule,16,M4
+6,Threshold rule,17,M4
+6,Threshold rule,18,M4
+6,Threshold rule,19,M4
+6,Threshold rule,20,M4
+6,Validation-based switching,0,M1
+6,Validation-based switching,1,M1
+6,Validation-based switching,2,M3
+6,Validation-based switching,3,M4
+6,Validation-based switching,4,M4
+6,Validation-based switching,5,M4
+6,Validation-based switching,6,M4
+6,Validation-based switching,7,M4
+6,Validation-based switching,8,M4
+6,Validation-based switching,9,M4
+6,Validation-based switching,10,M4
+6,Validation-based switching,11,M4
+6,Validation-based switching,12,M4
+6,Validation-based switching,13,M4
+6,Validation-based switching,14,M4
+6,Validation-based switching,15,M4
+6,Validation-based switching,16,M4
+6,Validation-based switching,17,M4
+6,Validation-based switching,18,M4
+6,Validation-based switching,19,M4
+6,Validation-based switching,20,M4
+6,Oracle (hindsight),0,M1
+6,Oracle (hindsight),1,M3
+6,Oracle (hindsight),2,M4
+6,Oracle (hindsight),3,M4
+6,Oracle (hindsight),4,M4
+6,Oracle (hindsight),5,M4
+6,Oracle (hindsight),6,M4
+6,Oracle (hindsight),7,M4
+6,Oracle (hindsight),8,M4
+6,Oracle (hindsight),9,M4
+6,Oracle (hindsight),10,M4
+6,Oracle (hindsight),11,M4
+6,Oracle (hindsight),12,M4
+6,Oracle (hindsight),13,M4
+6,Oracle (hindsight),14,M4
+6,Oracle (hindsight),15,M4
+6,Oracle (hindsight),16,M4
+6,Oracle (hindsight),17,M4
+6,Oracle (hindsight),18,M4
+6,Oracle (hindsight),19,M4
+6,Oracle (hindsight),20,M4
+7,Fixed: BKT literature,0,M1
+7,Fixed: BKT literature,1,M1
+7,Fixed: BKT literature,2,M1
+7,Fixed: BKT literature,3,M1
+7,Fixed: BKT literature,4,M1
+7,Fixed: BKT literature,5,M1
+7,Fixed: BKT literature,6,M1
+7,Fixed: BKT literature,7,M1
+7,Fixed: BKT literature,8,M1
+7,Fixed: BKT literature,9,M1
+7,Fixed: BKT literature,10,M1
+7,Fixed: BKT literature,11,M1
+7,Fixed: BKT literature,12,M1
+7,Fixed: BKT literature,13,M1
+7,Fixed: BKT literature,14,M1
+7,Fixed: BKT literature,15,M1
+7,Fixed: BKT literature,16,M1
+7,Fixed: BKT literature,17,M1
+7,Fixed: BKT literature,18,M1
+7,Fixed: BKT literature,19,M1
+7,Fixed: BKT literature,20,M1
+7,Fixed: BKT fitted,0,M1
+7,Fixed: BKT fitted,1,M2
+7,Fixed: BKT fitted,2,M2
+7,Fixed: BKT fitted,3,M2
+7,Fixed: BKT fitted,4,M2
+7,Fixed: BKT fitted,5,M2
+7,Fixed: BKT fitted,6,M2
+7,Fixed: BKT fitted,7,M2
+7,Fixed: BKT fitted,8,M2
+7,Fixed: BKT fitted,9,M2
+7,Fixed: BKT fitted,10,M2
+7,Fixed: BKT fitted,11,M2
+7,Fixed: BKT fitted,12,M2
+7,Fixed: BKT fitted,13,M2
+7,Fixed: BKT fitted,14,M2
+7,Fixed: BKT fitted,15,M2
+7,Fixed: BKT fitted,16,M2
+7,Fixed: BKT fitted,17,M2
+7,Fixed: BKT fitted,18,M2
+7,Fixed: BKT fitted,19,M2
+7,Fixed: BKT fitted,20,M2
+7,Fixed: logistic regression,0,M1
+7,Fixed: logistic regression,1,M3
+7,Fixed: logistic regression,2,M3
+7,Fixed: logistic regression,3,M3
+7,Fixed: logistic regression,4,M3
+7,Fixed: logistic regression,5,M3
+7,Fixed: logistic regression,6,M3
+7,Fixed: logistic regression,7,M3
+7,Fixed: logistic regression,8,M3
+7,Fixed: logistic regression,9,M3
+7,Fixed: logistic regression,10,M3
+7,Fixed: logistic regression,11,M3
+7,Fixed: logistic regression,12,M3
+7,Fixed: logistic regression,13,M3
+7,Fixed: logistic regression,14,M3
+7,Fixed: logistic regression,15,M3
+7,Fixed: logistic regression,16,M3
+7,Fixed: logistic regression,17,M3
+7,Fixed: logistic regression,18,M3
+7,Fixed: logistic regression,19,M3
+7,Fixed: logistic regression,20,M3
+7,Fixed: XGBoost,0,M1
+7,Fixed: XGBoost,1,M4
+7,Fixed: XGBoost,2,M4
+7,Fixed: XGBoost,3,M4
+7,Fixed: XGBoost,4,M4
+7,Fixed: XGBoost,5,M4
+7,Fixed: XGBoost,6,M4
+7,Fixed: XGBoost,7,M4
+7,Fixed: XGBoost,8,M4
+7,Fixed: XGBoost,9,M4
+7,Fixed: XGBoost,10,M4
+7,Fixed: XGBoost,11,M4
+7,Fixed: XGBoost,12,M4
+7,Fixed: XGBoost,13,M4
+7,Fixed: XGBoost,14,M4
+7,Fixed: XGBoost,15,M4
+7,Fixed: XGBoost,16,M4
+7,Fixed: XGBoost,17,M4
+7,Fixed: XGBoost,18,M4
+7,Fixed: XGBoost,19,M4
+7,Fixed: XGBoost,20,M4
+7,Threshold rule,0,M1
+7,Threshold rule,1,M3
+7,Threshold rule,2,M3
+7,Threshold rule,3,M3
+7,Threshold rule,4,M4
+7,Threshold rule,5,M4
+7,Threshold rule,6,M4
+7,Threshold rule,7,M4
+7,Threshold rule,8,M4
+7,Threshold rule,9,M4
+7,Threshold rule,10,M4
+7,Threshold rule,11,M4
+7,Threshold rule,12,M4
+7,Threshold rule,13,M4
+7,Threshold rule,14,M4
+7,Threshold rule,15,M4
+7,Threshold rule,16,M4
+7,Threshold rule,17,M4
+7,Threshold rule,18,M4
+7,Threshold rule,19,M4
+7,Threshold rule,20,M4
+7,Validation-based switching,0,M1
+7,Validation-based switching,1,M1
+7,Validation-based switching,2,M3
+7,Validation-based switching,3,M3
+7,Validation-based switching,4,M3
+7,Validation-based switching,5,M4
+7,Validation-based switching,6,M3
+7,Validation-based switching,7,M3
+7,Validation-based switching,8,M4
+7,Validation-based switching,9,M4
+7,Validation-based switching,10,M4
+7,Validation-based switching,11,M4
+7,Validation-based switching,12,M4
+7,Validation-based switching,13,M4
+7,Validation-based switching,14,M4
+7,Validation-based switching,15,M4
+7,Validation-based switching,16,M4
+7,Validation-based switching,17,M4
+7,Validation-based switching,18,M4
+7,Validation-based switching,19,M4
+7,Validation-based switching,20,M4
+7,Oracle (hindsight),0,M1
+7,Oracle (hindsight),1,M3
+7,Oracle (hindsight),2,M3
+7,Oracle (hindsight),3,M3
+7,Oracle (hindsight),4,M4
+7,Oracle (hindsight),5,M3
+7,Oracle (hindsight),6,M3
+7,Oracle (hindsight),7,M4
+7,Oracle (hindsight),8,M4
+7,Oracle (hindsight),9,M4
+7,Oracle (hindsight),10,M4
+7,Oracle (hindsight),11,M4
+7,Oracle (hindsight),12,M4
+7,Oracle (hindsight),13,M4
+7,Oracle (hindsight),14,M4
+7,Oracle (hindsight),15,M4
+7,Oracle (hindsight),16,M4
+7,Oracle (hindsight),17,M4
+7,Oracle (hindsight),18,M4
+7,Oracle (hindsight),19,M4
+7,Oracle (hindsight),20,M4
+8,Fixed: BKT literature,0,M1
+8,Fixed: BKT literature,1,M1
+8,Fixed: BKT literature,2,M1
+8,Fixed: BKT literature,3,M1
+8,Fixed: BKT literature,4,M1
+8,Fixed: BKT literature,5,M1
+8,Fixed: BKT literature,6,M1
+8,Fixed: BKT literature,7,M1
+8,Fixed: BKT literature,8,M1
+8,Fixed: BKT literature,9,M1
+8,Fixed: BKT literature,10,M1
+8,Fixed: BKT literature,11,M1
+8,Fixed: BKT literature,12,M1
+8,Fixed: BKT literature,13,M1
+8,Fixed: BKT literature,14,M1
+8,Fixed: BKT literature,15,M1
+8,Fixed: BKT literature,16,M1
+8,Fixed: BKT literature,17,M1
+8,Fixed: BKT literature,18,M1
+8,Fixed: BKT literature,19,M1
+8,Fixed: BKT literature,20,M1
+8,Fixed: BKT fitted,0,M1
+8,Fixed: BKT fitted,1,M2
+8,Fixed: BKT fitted,2,M2
+8,Fixed: BKT fitted,3,M2
+8,Fixed: BKT fitted,4,M2
+8,Fixed: BKT fitted,5,M2
+8,Fixed: BKT fitted,6,M2
+8,Fixed: BKT fitted,7,M2
+8,Fixed: BKT fitted,8,M2
+8,Fixed: BKT fitted,9,M2
+8,Fixed: BKT fitted,10,M2
+8,Fixed: BKT fitted,11,M2
+8,Fixed: BKT fitted,12,M2
+8,Fixed: BKT fitted,13,M2
+8,Fixed: BKT fitted,14,M2
+8,Fixed: BKT fitted,15,M2
+8,Fixed: BKT fitted,16,M2
+8,Fixed: BKT fitted,17,M2
+8,Fixed: BKT fitted,18,M2
+8,Fixed: BKT fitted,19,M2
+8,Fixed: BKT fitted,20,M2
+8,Fixed: logistic regression,0,M1
+8,Fixed: logistic regression,1,M3
+8,Fixed: logistic regression,2,M3
+8,Fixed: logistic regression,3,M3
+8,Fixed: logistic regression,4,M3
+8,Fixed: logistic regression,5,M3
+8,Fixed: logistic regression,6,M3
+8,Fixed: logistic regression,7,M3
+8,Fixed: logistic regression,8,M3
+8,Fixed: logistic regression,9,M3
+8,Fixed: logistic regression,10,M3
+8,Fixed: logistic regression,11,M3
+8,Fixed: logistic regression,12,M3
+8,Fixed: logistic regression,13,M3
+8,Fixed: logistic regression,14,M3
+8,Fixed: logistic regression,15,M3
+8,Fixed: logistic regression,16,M3
+8,Fixed: logistic regression,17,M3
+8,Fixed: logistic regression,18,M3
+8,Fixed: logistic regression,19,M3
+8,Fixed: logistic regression,20,M3
+8,Fixed: XGBoost,0,M1
+8,Fixed: XGBoost,1,M4
+8,Fixed: XGBoost,2,M4
+8,Fixed: XGBoost,3,M4
+8,Fixed: XGBoost,4,M4
+8,Fixed: XGBoost,5,M4
+8,Fixed: XGBoost,6,M4
+8,Fixed: XGBoost,7,M4
+8,Fixed: XGBoost,8,M4
+8,Fixed: XGBoost,9,M4
+8,Fixed: XGBoost,10,M4
+8,Fixed: XGBoost,11,M4
+8,Fixed: XGBoost,12,M4
+8,Fixed: XGBoost,13,M4
+8,Fixed: XGBoost,14,M4
+8,Fixed: XGBoost,15,M4
+8,Fixed: XGBoost,16,M4
+8,Fixed: XGBoost,17,M4
+8,Fixed: XGBoost,18,M4
+8,Fixed: XGBoost,19,M4
+8,Fixed: XGBoost,20,M4
+8,Threshold rule,0,M1
+8,Threshold rule,1,M3
+8,Threshold rule,2,M3
+8,Threshold rule,3,M3
+8,Threshold rule,4,M4
+8,Threshold rule,5,M4
+8,Threshold rule,6,M4
+8,Threshold rule,7,M4
+8,Threshold rule,8,M4
+8,Threshold rule,9,M4
+8,Threshold rule,10,M4
+8,Threshold rule,11,M4
+8,Threshold rule,12,M4
+8,Threshold rule,13,M4
+8,Threshold rule,14,M4
+8,Threshold rule,15,M4
+8,Threshold rule,16,M4
+8,Threshold rule,17,M4
+8,Threshold rule,18,M4
+8,Threshold rule,19,M4
+8,Threshold rule,20,M4
+8,Validation-based switching,0,M1
+8,Validation-based switching,1,M1
+8,Validation-based switching,2,M3
+8,Validation-based switching,3,M3
+8,Validation-based switching,4,M4
+8,Validation-based switching,5,M4
+8,Validation-based switching,6,M4
+8,Validation-based switching,7,M4
+8,Validation-based switching,8,M4
+8,Validation-based switching,9,M4
+8,Validation-based switching,10,M4
+8,Validation-based switching,11,M4
+8,Validation-based switching,12,M4
+8,Validation-based switching,13,M4
+8,Validation-based switching,14,M4
+8,Validation-based switching,15,M4
+8,Validation-based switching,16,M4
+8,Validation-based switching,17,M4
+8,Validation-based switching,18,M4
+8,Validation-based switching,19,M4
+8,Validation-based switching,20,M4
+8,Oracle (hindsight),0,M1
+8,Oracle (hindsight),1,M3
+8,Oracle (hindsight),2,M3
+8,Oracle (hindsight),3,M4
+8,Oracle (hindsight),4,M4
+8,Oracle (hindsight),5,M4
+8,Oracle (hindsight),6,M4
+8,Oracle (hindsight),7,M4
+8,Oracle (hindsight),8,M4
+8,Oracle (hindsight),9,M4
+8,Oracle (hindsight),10,M4
+8,Oracle (hindsight),11,M4
+8,Oracle (hindsight),12,M4
+8,Oracle (hindsight),13,M4
+8,Oracle (hindsight),14,M4
+8,Oracle (hindsight),15,M4
+8,Oracle (hindsight),16,M4
+8,Oracle (hindsight),17,M4
+8,Oracle (hindsight),18,M4
+8,Oracle (hindsight),19,M4
+8,Oracle (hindsight),20,M4
+9,Fixed: BKT literature,0,M1
+9,Fixed: BKT literature,1,M1
+9,Fixed: BKT literature,2,M1
+9,Fixed: BKT literature,3,M1
+9,Fixed: BKT literature,4,M1
+9,Fixed: BKT literature,5,M1
+9,Fixed: BKT literature,6,M1
+9,Fixed: BKT literature,7,M1
+9,Fixed: BKT literature,8,M1
+9,Fixed: BKT literature,9,M1
+9,Fixed: BKT literature,10,M1
+9,Fixed: BKT literature,11,M1
+9,Fixed: BKT literature,12,M1
+9,Fixed: BKT literature,13,M1
+9,Fixed: BKT literature,14,M1
+9,Fixed: BKT literature,15,M1
+9,Fixed: BKT literature,16,M1
+9,Fixed: BKT literature,17,M1
+9,Fixed: BKT literature,18,M1
+9,Fixed: BKT literature,19,M1
+9,Fixed: BKT literature,20,M1
+9,Fixed: BKT fitted,0,M1
+9,Fixed: BKT fitted,1,M2
+9,Fixed: BKT fitted,2,M2
+9,Fixed: BKT fitted,3,M2
+9,Fixed: BKT fitted,4,M2
+9,Fixed: BKT fitted,5,M2
+9,Fixed: BKT fitted,6,M2
+9,Fixed: BKT fitted,7,M2
+9,Fixed: BKT fitted,8,M2
+9,Fixed: BKT fitted,9,M2
+9,Fixed: BKT fitted,10,M2
+9,Fixed: BKT fitted,11,M2
+9,Fixed: BKT fitted,12,M2
+9,Fixed: BKT fitted,13,M2
+9,Fixed: BKT fitted,14,M2
+9,Fixed: BKT fitted,15,M2
+9,Fixed: BKT fitted,16,M2
+9,Fixed: BKT fitted,17,M2
+9,Fixed: BKT fitted,18,M2
+9,Fixed: BKT fitted,19,M2
+9,Fixed: BKT fitted,20,M2
+9,Fixed: logistic regression,0,M1
+9,Fixed: logistic regression,1,M3
+9,Fixed: logistic regression,2,M3
+9,Fixed: logistic regression,3,M3
+9,Fixed: logistic regression,4,M3
+9,Fixed: logistic regression,5,M3
+9,Fixed: logistic regression,6,M3
+9,Fixed: logistic regression,7,M3
+9,Fixed: logistic regression,8,M3
+9,Fixed: logistic regression,9,M3
+9,Fixed: logistic regression,10,M3
+9,Fixed: logistic regression,11,M3
+9,Fixed: logistic regression,12,M3
+9,Fixed: logistic regression,13,M3
+9,Fixed: logistic regression,14,M3
+9,Fixed: logistic regression,15,M3
+9,Fixed: logistic regression,16,M3
+9,Fixed: logistic regression,17,M3
+9,Fixed: logistic regression,18,M3
+9,Fixed: logistic regression,19,M3
+9,Fixed: logistic regression,20,M3
+9,Fixed: XGBoost,0,M1
+9,Fixed: XGBoost,1,M4
+9,Fixed: XGBoost,2,M4
+9,Fixed: XGBoost,3,M4
+9,Fixed: XGBoost,4,M4
+9,Fixed: XGBoost,5,M4
+9,Fixed: XGBoost,6,M4
+9,Fixed: XGBoost,7,M4
+9,Fixed: XGBoost,8,M4
+9,Fixed: XGBoost,9,M4
+9,Fixed: XGBoost,10,M4
+9,Fixed: XGBoost,11,M4
+9,Fixed: XGBoost,12,M4
+9,Fixed: XGBoost,13,M4
+9,Fixed: XGBoost,14,M4
+9,Fixed: XGBoost,15,M4
+9,Fixed: XGBoost,16,M4
+9,Fixed: XGBoost,17,M4
+9,Fixed: XGBoost,18,M4
+9,Fixed: XGBoost,19,M4
+9,Fixed: XGBoost,20,M4
+9,Threshold rule,0,M1
+9,Threshold rule,1,M3
+9,Threshold rule,2,M3
+9,Threshold rule,3,M3
+9,Threshold rule,4,M4
+9,Threshold rule,5,M4
+9,Threshold rule,6,M4
+9,Threshold rule,7,M4
+9,Threshold rule,8,M4
+9,Threshold rule,9,M4
+9,Threshold rule,10,M4
+9,Threshold rule,11,M4
+9,Threshold rule,12,M4
+9,Threshold rule,13,M4
+9,Threshold rule,14,M4
+9,Threshold rule,15,M4
+9,Threshold rule,16,M4
+9,Threshold rule,17,M4
+9,Threshold rule,18,M4
+9,Threshold rule,19,M4
+9,Threshold rule,20,M4
+9,Validation-based switching,0,M1
+9,Validation-based switching,1,M1
+9,Validation-based switching,2,M3
+9,Validation-based switching,3,M3
+9,Validation-based switching,4,M4
+9,Validation-based switching,5,M4
+9,Validation-based switching,6,M3
+9,Validation-based switching,7,M4
+9,Validation-based switching,8,M4
+9,Validation-based switching,9,M4
+9,Validation-based switching,10,M4
+9,Validation-based switching,11,M4
+9,Validation-based switching,12,M4
+9,Validation-based switching,13,M4
+9,Validation-based switching,14,M4
+9,Validation-based switching,15,M4
+9,Validation-based switching,16,M4
+9,Validation-based switching,17,M4
+9,Validation-based switching,18,M4
+9,Validation-based switching,19,M4
+9,Validation-based switching,20,M4
+9,Oracle (hindsight),0,M1
+9,Oracle (hindsight),1,M3
+9,Oracle (hindsight),2,M3
+9,Oracle (hindsight),3,M4
+9,Oracle (hindsight),4,M4
+9,Oracle (hindsight),5,M3
+9,Oracle (hindsight),6,M4
+9,Oracle (hindsight),7,M4
+9,Oracle (hindsight),8,M4
+9,Oracle (hindsight),9,M4
+9,Oracle (hindsight),10,M4
+9,Oracle (hindsight),11,M4
+9,Oracle (hindsight),12,M4
+9,Oracle (hindsight),13,M4
+9,Oracle (hindsight),14,M4
+9,Oracle (hindsight),15,M4
+9,Oracle (hindsight),16,M4
+9,Oracle (hindsight),17,M4
+9,Oracle (hindsight),18,M4
+9,Oracle (hindsight),19,M4
+9,Oracle (hindsight),20,M4
+chrono,Fixed: BKT literature,0,M1
+chrono,Fixed: BKT literature,1,M1
+chrono,Fixed: BKT literature,2,M1
+chrono,Fixed: BKT literature,3,M1
+chrono,Fixed: BKT literature,4,M1
+chrono,Fixed: BKT literature,5,M1
+chrono,Fixed: BKT literature,6,M1
+chrono,Fixed: BKT literature,7,M1
+chrono,Fixed: BKT literature,8,M1
+chrono,Fixed: BKT literature,9,M1
+chrono,Fixed: BKT literature,10,M1
+chrono,Fixed: BKT literature,11,M1
+chrono,Fixed: BKT literature,12,M1
+chrono,Fixed: BKT literature,13,M1
+chrono,Fixed: BKT literature,14,M1
+chrono,Fixed: BKT literature,15,M1
+chrono,Fixed: BKT literature,16,M1
+chrono,Fixed: BKT literature,17,M1
+chrono,Fixed: BKT literature,18,M1
+chrono,Fixed: BKT literature,19,M1
+chrono,Fixed: BKT literature,20,M1
+chrono,Fixed: BKT fitted,0,M1
+chrono,Fixed: BKT fitted,1,M2
+chrono,Fixed: BKT fitted,2,M2
+chrono,Fixed: BKT fitted,3,M2
+chrono,Fixed: BKT fitted,4,M2
+chrono,Fixed: BKT fitted,5,M2
+chrono,Fixed: BKT fitted,6,M2
+chrono,Fixed: BKT fitted,7,M2
+chrono,Fixed: BKT fitted,8,M2
+chrono,Fixed: BKT fitted,9,M2
+chrono,Fixed: BKT fitted,10,M2
+chrono,Fixed: BKT fitted,11,M2
+chrono,Fixed: BKT fitted,12,M2
+chrono,Fixed: BKT fitted,13,M2
+chrono,Fixed: BKT fitted,14,M2
+chrono,Fixed: BKT fitted,15,M2
+chrono,Fixed: BKT fitted,16,M2
+chrono,Fixed: BKT fitted,17,M2
+chrono,Fixed: BKT fitted,18,M2
+chrono,Fixed: BKT fitted,19,M2
+chrono,Fixed: BKT fitted,20,M2
+chrono,Fixed: logistic regression,0,M1
+chrono,Fixed: logistic regression,1,M3
+chrono,Fixed: logistic regression,2,M3
+chrono,Fixed: logistic regression,3,M3
+chrono,Fixed: logistic regression,4,M3
+chrono,Fixed: logistic regression,5,M3
+chrono,Fixed: logistic regression,6,M3
+chrono,Fixed: logistic regression,7,M3
+chrono,Fixed: logistic regression,8,M3
+chrono,Fixed: logistic regression,9,M3
+chrono,Fixed: logistic regression,10,M3
+chrono,Fixed: logistic regression,11,M3
+chrono,Fixed: logistic regression,12,M3
+chrono,Fixed: logistic regression,13,M3
+chrono,Fixed: logistic regression,14,M3
+chrono,Fixed: logistic regression,15,M3
+chrono,Fixed: logistic regression,16,M3
+chrono,Fixed: logistic regression,17,M3
+chrono,Fixed: logistic regression,18,M3
+chrono,Fixed: logistic regression,19,M3
+chrono,Fixed: logistic regression,20,M3
+chrono,Fixed: XGBoost,0,M1
+chrono,Fixed: XGBoost,1,M4
+chrono,Fixed: XGBoost,2,M4
+chrono,Fixed: XGBoost,3,M4
+chrono,Fixed: XGBoost,4,M4
+chrono,Fixed: XGBoost,5,M4
+chrono,Fixed: XGBoost,6,M4
+chrono,Fixed: XGBoost,7,M4
+chrono,Fixed: XGBoost,8,M4
+chrono,Fixed: XGBoost,9,M4
+chrono,Fixed: XGBoost,10,M4
+chrono,Fixed: XGBoost,11,M4
+chrono,Fixed: XGBoost,12,M4
+chrono,Fixed: XGBoost,13,M4
+chrono,Fixed: XGBoost,14,M4
+chrono,Fixed: XGBoost,15,M4
+chrono,Fixed: XGBoost,16,M4
+chrono,Fixed: XGBoost,17,M4
+chrono,Fixed: XGBoost,18,M4
+chrono,Fixed: XGBoost,19,M4
+chrono,Fixed: XGBoost,20,M4
+chrono,Threshold rule,0,M1
+chrono,Threshold rule,1,M3
+chrono,Threshold rule,2,M3
+chrono,Threshold rule,3,M3
+chrono,Threshold rule,4,M4
+chrono,Threshold rule,5,M4
+chrono,Threshold rule,6,M4
+chrono,Threshold rule,7,M4
+chrono,Threshold rule,8,M4
+chrono,Threshold rule,9,M4
+chrono,Threshold rule,10,M4
+chrono,Threshold rule,11,M4
+chrono,Threshold rule,12,M4
+chrono,Threshold rule,13,M4
+chrono,Threshold rule,14,M4
+chrono,Threshold rule,15,M4
+chrono,Threshold rule,16,M4
+chrono,Threshold rule,17,M4
+chrono,Threshold rule,18,M4
+chrono,Threshold rule,19,M4
+chrono,Threshold rule,20,M4
+chrono,Validation-based switching,0,M1
+chrono,Validation-based switching,1,M1
+chrono,Validation-based switching,2,M3
+chrono,Validation-based switching,3,M4
+chrono,Validation-based switching,4,M3
+chrono,Validation-based switching,5,M4
+chrono,Validation-based switching,6,M4
+chrono,Validation-based switching,7,M3
+chrono,Validation-based switching,8,M4
+chrono,Validation-based switching,9,M4
+chrono,Validation-based switching,10,M4
+chrono,Validation-based switching,11,M4
+chrono,Validation-based switching,12,M4
+chrono,Validation-based switching,13,M4
+chrono,Validation-based switching,14,M4
+chrono,Validation-based switching,15,M4
+chrono,Validation-based switching,16,M2
+chrono,Validation-based switching,17,M4
+chrono,Validation-based switching,18,M4
+chrono,Validation-based switching,19,M4
+chrono,Validation-based switching,20,M4
+chrono,Oracle (hindsight),0,M1
+chrono,Oracle (hindsight),1,M3
+chrono,Oracle (hindsight),2,M4
+chrono,Oracle (hindsight),3,M3
+chrono,Oracle (hindsight),4,M4
+chrono,Oracle (hindsight),5,M4
+chrono,Oracle (hindsight),6,M3
+chrono,Oracle (hindsight),7,M4
+chrono,Oracle (hindsight),8,M4
+chrono,Oracle (hindsight),9,M4
+chrono,Oracle (hindsight),10,M4
+chrono,Oracle (hindsight),11,M4
+chrono,Oracle (hindsight),12,M4
+chrono,Oracle (hindsight),13,M4
+chrono,Oracle (hindsight),14,M4
+chrono,Oracle (hindsight),15,M2
+chrono,Oracle (hindsight),16,M4
+chrono,Oracle (hindsight),17,M4
+chrono,Oracle (hindsight),18,M4
+chrono,Oracle (hindsight),19,M4
+chrono,Oracle (hindsight),20,M4
